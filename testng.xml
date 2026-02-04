@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AutomationExercise_TestNG_Suite">
+
+    <test name="Login_Search_AddToCart_Logout">
+        <classes>
+            <class name="com.tests.AutomationExerciseTest"/>
+        </classes>
+    </test>
+
+</suite>
